@@ -1,0 +1,11 @@
+#!/bin/bash
+
+expr="$1"
+
+if [ -z "$expr" ]; then
+  echo "Usage: ./mycal 2+3"
+  exit 1
+fi
+
+result=$(echo "$expr" | bc)
+echo "Result: $result"
